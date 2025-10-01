@@ -1,1 +1,9 @@
-In class exercise 2
+#input
+s = int(input("3+5=?"));
+sum = 3+5;
+
+#solution
+if s==sum:
+print("congrats!");
+else:
+print(sum);
